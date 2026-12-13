@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Service
-ServiceTypes=Krita/PythonPlugin
-X-KDE-Library=krita_modern_minimal_ui
-X-Python-2-Compatible=false
-X-Krita-Manual=manual.html
-Name=Krita Modern Minimal UI Redesign
-Comment=Desktop-centric space-saving UI overhaul for Krita 5.3 (Qt5): freely resizable floating Toolbox (1-col vertical, multi-col, or 1-row horizontal) with Photoshop-style tool grouping, auto-fitting Tool Options, unified menu/title bar with Top-Edge Quick Layout Snap, and zero-gap docker tabs.
